@@ -4,7 +4,9 @@ Matéria: Projeto de Software
 
 Integrantes:
 
-  * Nasser Bazaan: descrição
+  * Nasser Bazaan: Cursando Ciência da Computação no Mackenzie desde 2019, atualmente no 4º semestre, sempre me interessei por aprender mais sobre computação e foram nesses últimos anos que me aprofundei e decidi entrar neste curso. Com conhecimento na linguagem Python e aprendendo C e C++, estou a procura de um estágio para complementar os estudos vistos em aula. 
+Idiomas: Inglês Avançado; Espanhol Básico.
+
 
   * Lucas Marra: Iniciei o curso de Ciências da Computação no Mackenzie em 2018, tranquei o mesmo em 2019 para me juntar as fileiras das Forças Armadas. Servi à FAB (Força Aérea brasileira) no período de um ano (Março/2019 até Março/2020). Retornei este ano (2020) ao curso e atualmente estou à procura de um estágio.
   
