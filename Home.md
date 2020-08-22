@@ -6,7 +6,7 @@ Integrantes:
 
   Nasser Bazaan: descrição
 
-  Lucas Marra: descrição
+  Lucas Marra: Iniciei o curso de Ciências da Computação no Mackenzie em 2018, tranquei o mesmo em 2019 para me juntar as fileiras das Forças Armadas. Servi à FAB (Força Aérea brasileira) no período de um ano (Março/2019 até Março/2020). Retornei este ano ao curso e atualmente estou à procura de um estágio.
 
   Pedro Savoy: descrição
 
