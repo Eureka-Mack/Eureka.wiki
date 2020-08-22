@@ -12,7 +12,10 @@ Integrantes:
   
     Espanhol: Básico
 
-  * Pedro Savoy: descrição
+  * Pedro Savoy: A curiosidade sobre programação começou em 2015 quando comecei a ver vídeos sobre o assunto. Comecei apreendendo c++ e depois de conhecer pessoas da área, fui indicado para mudar para Python e é hoje a linguagem que domino mais. Iniciei o curso de ciência da computação em 2018 no Mackenzie e agora estou começando a aprender web development, mas ainda estou bem no começo. Já fiz alguns trabalhos pequenos para clientes e procuro agora um estágio. 
+
+Ensino médio - Colégio Notre Dame 2015/17
+Idiomas - Inglês Avançado (CAE); Espanhol intermediário; Francês Básico
 
 Tema 1 - Alguém compra itens de um restaurante que está no aplicativo, o aplicativo manda o pedido para o restaurante esperando aprovação. Ao sair a aprovação o aplicativo contacta um de seus motoristas para entregar a mercadoria no endereço que o cliente pediu.
 
