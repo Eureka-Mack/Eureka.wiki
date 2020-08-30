@@ -1,4 +1,4 @@
-**Primeira Entrega**
+**Primeira Entrega** (22/08/2020)
 
 Projeto: Eureka
 
@@ -21,7 +21,7 @@ Ensino médio - Colégio Notre Dame 2015/17 Idiomas - Inglês Avançado (CAE); E
 
 Tema 1 - Alguém compra itens de um restaurante que está no aplicativo, o aplicativo manda o pedido para o restaurante esperando aprovação. Ao sair a aprovação o aplicativo contacta um de seus motoristas para entregar a mercadoria no endereço que o cliente pediu.
 
-**Segunda Entrega**
+**Segunda Entrega** (29/08/2020)
 
 Usuários do Aplicativo e funções que cada um participa:
 
