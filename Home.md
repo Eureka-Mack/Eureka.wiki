@@ -1,3 +1,5 @@
+**Primeira Entrega**
+
 Projeto: Eureka
 
 Matéria: Projeto de Software
@@ -18,4 +20,21 @@ Idiomas: Inglês Avançado; Espanhol Básico.
 Ensino médio - Colégio Notre Dame 2015/17 Idiomas - Inglês Avançado (CAE); Espanhol intermediário; Francês Básico
 
 Tema 1 - Alguém compra itens de um restaurante que está no aplicativo, o aplicativo manda o pedido para o restaurante esperando aprovação. Ao sair a aprovação o aplicativo contacta um de seus motoristas para entregar a mercadoria no endereço que o cliente pediu.
+
+**Segunda Entrega**
+
+Usuários do Aplicativo e funções que cada um participa:
+
+Comprador - O comprador terá acesso aos itens para compra que o aplicativo tem para venda; terá acesso ao pagamento e confirmação do pedido; terá acesso a rastrear seu pedido, ou seja, notificações de quando o pedido estiver pronto / quando o pedido for entregue ao entregador / quando chegar no endereço que o cliente pediu;  acesso a comunicação comprador/aplicativo  entregador/comprador.
+
+Aplicativo - O Aplicativo terá acesso a todas as funções do aplicativo; aprovação de pedidos (desde aprovação do pagamento a aprovação do restaurante); acesso a enviar os motoristas para busca e entrega dos pedidos (rastreamento); acesso a comunicação comprador/aplicativo  entregador/aplicativo 
+aplicativo/restaurante.
+
+Restaurante - O restaurante terá acesso a edição do seu menu no aplicativo; acesso a comprovação de pagamento do pedido; acesso a comunicação entregador/restaurante aplicativo/restaurante. 
+
+
+
+
+
+
 
