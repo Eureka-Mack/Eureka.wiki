@@ -33,8 +33,3 @@ aplicativo/restaurante.
 Restaurante - O restaurante terá acesso a edição do seu menu no aplicativo; acesso a comprovação de pagamento do pedido; acesso a comunicação entregador/restaurante aplicativo/restaurante. 
 
 
-
-
-
-
-
