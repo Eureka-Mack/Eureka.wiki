@@ -42,13 +42,13 @@ Diagrama de caso de uso:
 
 Dicionário de dados:
 
- * Comprador - 
+ * Comprador - Descrição: Este ator é quem compra os itens disponibilizados pelos restaurantes parceiros do aplicativo. Usos: Adicionar e deletar itens a sua compra; Envio de proposta corrida para o motorista; Verificação se a corrida for aceita ou recusada pelo motorista; Verificação e confirmação do pedido; Verificação do pagamento; Comunicação com o aplicativo, motorista e restaurante; Monitoramento do pedido (Preparo, envio e entrega)
 
- * Aplicativo - 
+ * Aplicativo - Descrição: Este Ator é o administrador do aplicativo inteiro. Usos: Alterar e aprovar restaurantes clientes do aplicativo; Verificação e confirmação do pedido; Verificação do pagamento; Comunicação com o restaurante, motorista e comprador; Monitoramento do pedido (Preparo, envio e entrega)
 
- * Restaurante - 
+ * Restaurante - Descrição: Este ator fornece os itens que serão vendidos no aplicativo. Usos: Alterar o seu cardápio (adicionar ou deletar itens); Verificação e confirmação do pedido; Verificação do pagamento; Comunicação com o aplicativo, motorista e comprador.
 
- * Motorista - 
+ * Motorista - Descrição: Este ator é responsável pela entrega do pedido. Usos: Recebimento de proposta de corrida (aceitar ou recusar); Monitoramento do preparo do pedido; Confirmação da entrega do pedido; Comunicação com o aplicativo, restaurante e comparador.
 
 
 
