@@ -27,10 +27,11 @@ Usuários do Aplicativo e funções que cada um participa:
 
  * Comprador - O comprador terá acesso aos itens para compra que o aplicativo tem para venda; terá acesso ao pagamento e confirmação do pedido; terá acesso a rastrear seu pedido, ou seja, notificações de quando o pedido estiver pronto / quando o pedido for entregue ao entregador / quando chegar no endereço que o cliente pediu;  acesso a comunicação comprador/aplicativo  entregador/comprador.
 
- * Aplicativo - O Aplicativo terá acesso a todas as funções do aplicativo; aprovação de pedidos (desde aprovação do pagamento a aprovação do restaurante); acesso a enviar os motoristas para busca e entrega dos pedidos (rastreamento); acesso a comunicação comprador/aplicativo  entregador/aplicativo 
-aplicativo/restaurante.
-
  * Restaurante - O restaurante terá acesso a edição do seu menu no aplicativo; acesso a comprovação de pagamento do pedido; acesso a comunicação entregador/restaurante aplicativo/restaurante. 
+
+ * Motorista - O motorista terá acesso a proposta de corrida (aceitar ou recusar); monitoramento do pedido (preparo); confirmação da entrega; comunicação com o aplicativo, restaurante e comparador.
+
+Obs: Resolvemos tirar o ator "Aplicativo" após analisar melhor os modelos propostos em aula 06/09/2020)
 
 ![fluxograma_1](https://github.com/Eureka-Mack/Eureka/blob/master/fluxograma_atv2.jpg)
 
@@ -43,8 +44,6 @@ Diagrama de caso de uso:
 Dicionário de dados:
 
  * Comprador - Descrição: Este ator é quem compra os itens disponibilizados pelos restaurantes parceiros do aplicativo. Usos: Adicionar e deletar itens a sua compra; Envio de proposta corrida para o motorista; Verificação se a corrida for aceita ou recusada pelo motorista; Verificação e confirmação do pedido; Verificação do pagamento; Comunicação com o aplicativo, motorista e restaurante; Monitoramento do pedido (Preparo, envio e entrega)
-
- * Aplicativo - Descrição: Este Ator é o administrador do aplicativo inteiro. Usos: Alterar e aprovar restaurantes clientes do aplicativo; Verificação e confirmação do pedido; Verificação do pagamento; Comunicação com o restaurante, motorista e comprador; Monitoramento do pedido (Preparo, envio e entrega)
 
  * Restaurante - Descrição: Este ator fornece os itens que serão vendidos no aplicativo. Usos: Alterar o seu cardápio (adicionar ou deletar itens); Verificação e confirmação do pedido; Verificação do pagamento; Comunicação com o aplicativo, motorista e comprador.
 
