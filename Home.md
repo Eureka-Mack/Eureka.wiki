@@ -34,3 +34,21 @@ Restaurante - O restaurante terá acesso a edição do seu menu no aplicativo; a
 
 ![fluxograma_1](https://github.com/Eureka-Mack/Eureka/blob/master/fluxograma_atv2.jpg)
 
+**Terceira Entrega 06/09/2020**
+
+Diagrama de caso de uso:
+
+
+
+Dicionário de dados:
+
+Comprador - 
+
+Aplicativo - 
+
+Restaurante - 
+
+Motorista - 
+
+
+
