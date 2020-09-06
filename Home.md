@@ -42,13 +42,13 @@ Diagrama de caso de uso:
 
 Dicionário de dados:
 
-Comprador - 
+ * Comprador - 
 
-Aplicativo - 
+ * Aplicativo - 
 
-Restaurante - 
+ * Restaurante - 
 
-Motorista - 
+ * Motorista - 
 
 
 
