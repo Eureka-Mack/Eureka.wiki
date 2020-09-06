@@ -25,12 +25,12 @@ Tema 1 - Alguém compra itens de um restaurante que está no aplicativo, o aplic
 
 Usuários do Aplicativo e funções que cada um participa:
 
-Comprador - O comprador terá acesso aos itens para compra que o aplicativo tem para venda; terá acesso ao pagamento e confirmação do pedido; terá acesso a rastrear seu pedido, ou seja, notificações de quando o pedido estiver pronto / quando o pedido for entregue ao entregador / quando chegar no endereço que o cliente pediu;  acesso a comunicação comprador/aplicativo  entregador/comprador.
+ * Comprador - O comprador terá acesso aos itens para compra que o aplicativo tem para venda; terá acesso ao pagamento e confirmação do pedido; terá acesso a rastrear seu pedido, ou seja, notificações de quando o pedido estiver pronto / quando o pedido for entregue ao entregador / quando chegar no endereço que o cliente pediu;  acesso a comunicação comprador/aplicativo  entregador/comprador.
 
-Aplicativo - O Aplicativo terá acesso a todas as funções do aplicativo; aprovação de pedidos (desde aprovação do pagamento a aprovação do restaurante); acesso a enviar os motoristas para busca e entrega dos pedidos (rastreamento); acesso a comunicação comprador/aplicativo  entregador/aplicativo 
+ * Aplicativo - O Aplicativo terá acesso a todas as funções do aplicativo; aprovação de pedidos (desde aprovação do pagamento a aprovação do restaurante); acesso a enviar os motoristas para busca e entrega dos pedidos (rastreamento); acesso a comunicação comprador/aplicativo  entregador/aplicativo 
 aplicativo/restaurante.
 
-Restaurante - O restaurante terá acesso a edição do seu menu no aplicativo; acesso a comprovação de pagamento do pedido; acesso a comunicação entregador/restaurante aplicativo/restaurante. 
+ * Restaurante - O restaurante terá acesso a edição do seu menu no aplicativo; acesso a comprovação de pagamento do pedido; acesso a comunicação entregador/restaurante aplicativo/restaurante. 
 
 ![fluxograma_1](https://github.com/Eureka-Mack/Eureka/blob/master/fluxograma_atv2.jpg)
 
