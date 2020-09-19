@@ -39,7 +39,7 @@ Obs: Resolvemos tirar o ator "Aplicativo" após analisar melhor os modelos propo
 
 Diagrama de caso de uso:
 
-![Diagrama de Caso de Uso ex 3](https://github.com/Eureka-Mack/Eureka/blob/master/ex3_projetoDeSoftware.jpg)
+![Diagrama de Caso de Uso ex 3](https://github.com/Eureka-Mack/Eureka/blob/master/index.jpg)
 
 Dicionário de dados:
 
