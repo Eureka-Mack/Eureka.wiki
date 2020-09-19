@@ -51,4 +51,4 @@ Dicionário de dados:
 
 **Quarta entrega** (19/09/2020)
 
-
+![Especificação de Cenário de Caso de Uso](https://github.com/Eureka-Mack/Eureka/blob/master/Especifica%C3%A7%C3%A3o%20de%20Cen%C3%A1rio%20de%20Caso%20de%20Uso%20com%20link%20wiki.pdf)
