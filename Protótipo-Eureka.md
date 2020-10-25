@@ -2,3 +2,4 @@
 ![]([Imgur](https://i.imgur.com/tM44VSr.png))
 ![]([Imgur](https://i.imgur.com/kdJxcsg.png))
 ![]([Imgur](https://i.imgur.com/rddQ0SF.png))
+![Alt text](relative/path/to/(https://i.imgur.com/rddQ0SF.png)=true "Title")
