@@ -4,5 +4,8 @@ Gerenciamento do Restaurante - feito por Pedro Savoy Prieto
 
 Consumidor realiza Pedido - Nasser Bazaan
 
+![](https://github.com/Eureka-Mack/Eureka/blob/master/diagrama de sequencia 2.jpg)
 
 Motoboy realiza afiliação - Lucas Marra
+
+![](https://github.com/Eureka-Mack/Eureka/blob/master/diagrama%20de%20sequencia%201.jpg)
