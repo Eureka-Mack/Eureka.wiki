@@ -8,4 +8,4 @@ Consumidor realiza Pedido - Nasser Bazaan
 
 Motoboy realiza afiliação - Lucas Marra
 
-![](https://github.com/Eureka-Mack/Eureka/blob/master/diagrama%20de%20sequencia%201.jpg)
+![](https://github.com/Eureka-Mack/Eureka/blob/master/sequencia.jpg)
