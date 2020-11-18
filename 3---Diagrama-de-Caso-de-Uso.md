@@ -2,7 +2,7 @@
 
 Diagrama de caso de uso:
 
-![Diagrama de Caso de Uso ex 3](https://github.com/Eureka-Mack/Eureka/blob/master/index2.jpg)
+![Diagrama de Caso de Uso ex 3](https://github.com/Eureka-Mack/Eureka/blob/master/diagrama%20de%20caso%20de%20uso%20v3.jpg)
 
 Dicionário de dados:
 
